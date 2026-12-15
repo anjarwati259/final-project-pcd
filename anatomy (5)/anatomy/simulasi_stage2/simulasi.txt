@@ -1,0 +1,32 @@
+============================================================================================
+SIMULASI STAGE 2 BARU (tanpa training)   prefix: usulan_   seed: 10
+gambar train: 5778 | bukan berlabel: 5501 | lolos CLIP: 5111 (batas sim 23.0578)
+============================================================================================
+
+Pembanding per seed (skor Stage 1): normal tertinggi N | median KL2 berlabel | median KL3 berlabel
+  seed 1001    N=0.2384   K2=0.4516   K3=0.6647
+  seed 138647  N=0.3980   K2=0.4703   K3=0.7086
+  seed 193     N=0.4351   K2=0.5610   K3=0.6453
+  seed 34      N=0.4969   K2=0.5259   K3=0.6923
+  seed 44      N=0.3965   K2=0.4668   K3=0.6447
+  seed 71530   N=0.3765   K2=0.4856   K3=0.6220
+  seed 875688  N=0.4722   K2=0.5188   K3=0.6259
+  seed 8765    N=0.4088   K2=0.4681   K3=0.6069
+  seed 985772  N=0.3763   K2=0.4757   K3=0.6566
+  seed 244959  N=0.4745   K2=0.5393   K3=0.6606
+
+Kandidat aturan baru (semua seed >= 1,5): 641  ->  pita KL2: 89 | pita KL3: 396 | pita parah: 156
+
+GRADE KL ASLI PSEUDO-LABEL (hanya untuk dilaporkan)
+  aturan                                n   % KL>=2   KL0 KL1 KL2 KL3 KL4
+  Belton: 30 pseudo-label              30     100.0     0   0   0  12  18
+  BARU : 30 pseudo-label (10+10+10)    30      93.3     0   2  12   9   7
+     - pita KL2                        10      80.0     0   2   5   3   0
+     - pita KL3                        10     100.0     0   0   7   2   1
+     - pita parah                      10     100.0     0   0   0   4   6
+  Belton: 3 parah                       3     100.0     0   0   0   1   2
+  BARU : 3 parah                        3     100.0     0   0   0   2   1
+  + OA berlabel (ditambahkan)         130     100.0     0   0  66  64   0   (gabungan 10 seed)
+
+Catatan: aturan ditetapkan di awal; grade asli tidak dipakai untuk memilih. Efek pada FINAL baru diketahui
+setelah DCRL dilatih ulang dengan pseudo-label ini.
